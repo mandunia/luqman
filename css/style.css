@@ -1,0 +1,211 @@
+/* 1. PAGE BASE STYLING */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333333;
+}
+
+/* 2. HEADER & NAVIGATION BAR */
+header {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #3b82f6;
+}
+
+/* 3. CONTENT SECTIONS (CARD LAYOUT) */
+section {
+  max-width: 800px;
+  margin: 25px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #1e293b;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+/* 4. CIRCULAR PROFILE IMAGE */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #3b82f6;
+  display: block;
+  margin: 15px auto;
+}
+
+/* 5. MODERN TABLE STYLING */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* 6. FOOTER */
+footer {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* 7. ACTIVE NAV LINK, LISTS & EXTERNAL LINKS */
+nav a.active {
+  background-color: #3b82f6;
+}
+
+h3 {
+  color: #1e293b;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+ul {
+  line-height: 1.8;
+  padding-left: 22px;
+}
+
+.ext-link {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.ext-link:hover {
+  text-decoration: underline;
+}
+
+/* 8. FORM STYLING (CONTACT PAGE) */
+form {
+  margin-top: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  color: #1e293b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+}
+
+#charCount {
+  margin: 6px 0 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.btn-submit,
+.btn-reset {
+  margin-top: 18px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: #2563eb;
+  color: #ffffff;
+  margin-right: 8px;
+}
+
+.btn-submit:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-reset {
+  background-color: #64748b;
+  color: #ffffff;
+}
+
+.btn-reset:hover {
+  background-color: #475569;
+}
+
+/* 9. JAVASCRIPT FEEDBACK MESSAGES */
+#formMessage {
+  margin-top: 18px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.msg-success {
+  padding: 12px 15px;
+  border-radius: 5px;
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #22c55e;
+}
+
+.msg-error {
+  padding: 12px 15px;
+  border-radius: 5px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #ef4444;
+}
